@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spontan Games</title>
+<style>
+:root {
+  --bg:#07111f;
+  --panel:#101f35;
+  --panel2:#142945;
+  --accent:#168cff;
+  --text:#f4f8ff;
+  --muted:#a9bad0;
+}
+* {box-sizing:border-box}
+body {
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  transition:.3s;
+}
+header {
+  background:#09172b;
+  border-bottom:1px solid #203957;
+  padding:16px 6%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:15px;
+}
+.logo {display:flex;align-items:center;gap:12px;font-weight:900;font-size:21px}
+.logo-icon {
+  background:var(--accent);
+  border:2px solid #70bdff;
+  padding:10px;
+  border-radius:12px;
+}
+nav {display:flex;gap:16px;flex-wrap:wrap}
+nav a {
+  color:var(--text);
+  text-decoration:none;
+  font-size:14px;
+}
+nav a:hover {color:var(--accent)}
+button,select {
+  background:var(--accent);
+  color:white;
+  border:0;
+  padding:11px 15px;
+  border-radius:9px;
+  cursor:pointer;
+  font-weight:bold;
+}
+select {max-width:145px}
+main {max-width:1150px;margin:auto;padding:25px 20px}
+.hero {
+  background:linear-gradient(120deg,#102c53,#075dbb,#101b38);
+  border:1px solid #278aff;
+  border-radius:22px;
+  padding:65px 35px;
+  text-align:center;
+  margin-top:20px;
+  box-shadow:0 10px 45px #006eff20;
+}
+.hero small {letter-spacing:4px;color:#a8d7ff;font-weight:bold}
+.hero h1 {font-size:clamp(38px,8vw,76px);margin:18px 0}
+.hero h2 {font-size:clamp(22px,4vw,36px);color:#83c7ff}
+.hero p {color:#d2e6ff;line-height:1.7}
+section {margin:55px 0;scroll-margin-top:20px}
+.section-title {font-size:29px;margin-bottom:8px}
+.subtitle {color:var(--muted);margin-bottom:22px}
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:17px;
+}
+.card {
+  background:var(--panel);
+  border:1px solid #233d5b;
+  border-radius:15px;
+  padding:22px;
+  transition:.2s;
+}
+.card:hover {transform:translateY(-4px);border-color:var(--accent)}
+.card h3 {margin-top:0}
+.card p {color:var(--muted);line-height:1.6}
+.tag {
+  display:inline-block;
+  background:var(--accent);
+  color:white;
+  padding:6px 10px;
+  border-radius:7px;
+  font-size:11px;
+  font-weight:bold;
+}
+.current {border:2px solid var(--accent)}
+.news-date {color:var(--accent);font-size:12px}
+footer {
+  text-align:center;
+  padding:35px 15px;
+  background:#09172b;
+  color:var(--muted);
+  border-top:1px solid #203957;
+}
+footer strong {color:white}
+@media(max-width:600px) {
+  header {justify-content:center;text-align:center}
+  nav {justify-content:center}
+  .hero {padding:45px 17px}
+  .section-title {font-size:24px}
+}
+body.winter {
+  --bg:#071b32;--panel:#102d4a;--panel2:#173d60;--accent:#56c8ff;
+}
+body.summer {
+  --bg:#182318;--panel:#293e29;--panel2:#385338;--accent:#f2b632;
+}
+body.halloween {
+  --bg:#160d20;--panel:#291632;--panel2:#3b1b42;--accent:#ff7b20;
+}
+body.spring {
+  --bg:#10251c;--panel:#1b382b;--panel2:#28503b;--accent:#56d69a;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <span class="logo-icon">SG</span>
+    SPONTAN GAMES
+  </div>
+  <nav>
+    <a href="#home">Główna</a>
+    <a href="#projekty">Projekty</a>
+    <a href="#historia">Historia</a>
+    <a href="#aktualnosci">Aktualności</a>
+    <a href="#onas">O nas</a>
+  </nav>
+  <select id="theme" aria-label="Wybierz motyw">
+    <option value="standard">Standardowy</option>
+    <option value="winter">Winterfest</option>
+    <option value="summer">Letni</option>
+    <option value="halloween">Halloween</option>
+    <option value="spring">Wiosenny</option>
+  </select>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <small>NASZA SPOŁECZNOŚĆ GAMINGOWA</small>
+  <h1>SPONTAN GAMES</h1>
+  <h2>ROZDZIAŁ 6 – NOWA ERA</h2>
+  <p>Witamy w naszej społeczności! Tworzymy własne pomysły, sezony, mapy i wydarzenia Fortnite.</p>
+  <a href="#projekty"><button>POZNAJ NASZE PROJEKTY</button></a>
+</section>
+
+<section id="projekty">
+  <h2 class="section-title">🎮 Nasze projekty</h2>
+  <p class="subtitle">Pomysły tworzone przez Spontan Games.</p>
+  <div class="grid">
+    <article class="card">
+      <span class="tag">GŁÓWNY PROJEKT</span>
+      <h3>Fortnite Battle Royale</h3>
+      <p>Własne rozdziały, sezony, mapy, bronie, wydarzenia i przepustki bojowe.</p>
+    </article>
+    <article class="card">
+      <span class="tag">PROJEKT</span>
+      <h3>WAR ZONE</h3>
+      <p>Pomysł na tryb 8 na 8, dwie bazy, zimowe góry, punkty i własną przepustkę WAR.</p>
+    </article>
+    <article class="card">
+      <span class="tag">WYDARZENIE</span>
+      <h3>Winterfest</h3>
+      <p>Świąteczne projekty, zimowe mapy, prezenty i specjalne wydarzenia.</p>
+    </article>
+  </div>
+</section>
+
+<section id="historia">
+  <h2 class="section-title">📖 Nasza historia</h2>
+  <p class="subtitle">Historia kolejnych etapów Spontan Games.</p>
+  <div class="grid">
+    <article class="card"><h3>Rozdział 1</h3><p>Początki wspólnej pracy.</p></article>
+    <article class="card"><h3>Rozdział 2</h3><p>Dalsze wspólne tworzenie projektów.</p></article>
+    <article class="card"><h3>Rozdział 3</h3><p>Etap, w którym pracowaliśmy osobno.</p></article>
+    <article class="card"><h3>Rozdział 4</h3><p>Miejsce na historię i sezony.</p></article>
+    <article class="card"><h3>Rozdział 5</h3><p>Miejsce na historię i projekty, w tym Winterfest.</p></article>
+    <article class="card current">
+      <span class="tag">AKTUALNY</span>
+      <h3>Rozdział 6</h3>
+      <h2>NOWA ERA</h2>
+      <p>Nowy etap Spontan Games. Tworzymy kolejne projekty!</p>
+    </article>
+  </div>
+</section>
+
+<section id="pomysly">
+  <h2 class="section-title">💡 Nasze pomysły</h2>
+  <div class="grid">
+    <article class="card"><h3>🏜️ Pustkowie</h3><p>Pomysł na sezon w klimacie pustkowia.</p></article>
+    <article class="card"><h3>👻 Ciemność</h3><p>Ghost kontra Darkness.</p></article>
+    <article class="card"><h3>🔄 Pętla Remiksu</h3><p>Pomysł na sezon związany z remiksami.</p></article>
+    <article class="card"><h3>🌴 The Jungle People</h3><p>Projekt w klimacie dżungli.</p></article>
+    <article class="card"><h3>🏛️ Mitologia rzymska</h3><p>Sezon inspirowany starożytnym Rzymem.</p></article>
+  </div>
+</section>
+
+<section id="aktualnosci">
+  <h2 class="section-title">📰 Aktualności</h2>
+  <p class="subtitle">Informacje z życia Spontan Games.</p>
+  <div class="grid">
+    <article class="card">
+      <span class="news-date">AKTUALNIE</span>
+      <h3>Rozdział 6 – Nowa Era</h3>
+      <p>Rozpoczynamy nowy etap naszej wspólnej pracy.</p>
+    </article>
+    <article class="card">
+      <span class="news-date">SPONTAN GAMES</span>
+      <h3>Nasza strona internetowa</h3>
+      <p>Uruchomiliśmy własną stronę naszej społeczności!</p>
+    </article>
+  </div>
+</section>
+
+<section id="onas">
+  <h2 class="section-title">👥 O Spontan Games</h2>
+  <div class="card">
+    <h3>Kim jesteśmy?</h3>
+    <p>Spontan Games to mała społeczność tworzona przez dwóch kuzynów. Łączy nas pasja do Fortnite, kreatywność i wspólne wymyślanie nowych projektów.</p>
+    <p>Nie jesteśmy wielką firmą. Robimy to dla zabawy i satysfakcji z tworzenia!</p>
+    <strong>SPONTAN GAMES – GRAMY SPONTANICZNIE!</strong>
+  </div>
+</section>
+</main>
+
+<footer>
+  <strong>SPONTAN GAMES</strong>
+  <p>Nasza społeczność. Nasze pomysły. Nasza zabawa.</p>
+  <p>© 2026 Spontan Games</p>
+</footer>
+
+<script>
+const theme = document.getElementById("theme");
+const saved = localStorage.getItem("sg-theme") || "standard";
+theme.value = saved;
+document.body.className = saved === "standard" ? "" : saved;
+
+theme.addEventListener("change", () => {
+  const value = theme.value;
+  document.body.className = value === "standard" ? "" : value;
+  localStorage.setItem("sg-theme", value);
+});
+</script>
+</body>
+</html>
